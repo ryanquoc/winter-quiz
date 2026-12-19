@@ -1,0 +1,2239 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bản tin cuối năm của Ryan</title>
+    <meta
+      name="claude:search"
+      content="Bản tin cuối năm của Ryan: bài trắc nghiệm vui chủ đề Giáng Sinh, bạn bè đoán xem Ryan thích gì để nhận điểm độ thân thiết. Có biểu tượng động, cây thông lấp lánh treo thiệp chúc, nhạc nền vui, tuyết rơi và đèn nhấp nháy."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --gold: #ffd166;
+        --red: #e63950;
+        --text: #fff7ee;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Trebuchet MS", system-ui, sans-serif;
+        color: var(--text);
+        overflow-x: hidden;
+        background:
+          radial-gradient(circle at 15% 10%, #13684c 0, transparent 45%),
+          radial-gradient(circle at 90% 85%, #6b1230 0, transparent 50%),
+          #071f18;
+      }
+      .ic {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        vertical-align: -0.12em;
+      }
+      .lights {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 16px;
+        display: flex;
+        justify-content: space-around;
+        z-index: 6;
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      .lights i {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-top: 4px;
+        animation: tw 1.6s infinite;
+        box-shadow: 0 0 10px 3px currentColor;
+      }
+      .lights i:nth-child(4n + 1) {
+        background: #ff4d5e;
+        color: #ff4d5e;
+      }
+      .lights i:nth-child(4n + 2) {
+        background: var(--gold);
+        color: var(--gold);
+      }
+      .lights i:nth-child(4n + 3) {
+        background: #5ee08a;
+        color: #5ee08a;
+      }
+      .lights i:nth-child(4n) {
+        background: #fff3c4;
+        color: #fff3c4;
+      }
+      .lights i:nth-child(odd) {
+        animation-delay: 0.8s;
+      }
+      @keyframes tw {
+        50% {
+          opacity: 0.25;
+          transform: scale(0.8);
+        }
+      }
+      .snow,
+      .stick {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+      }
+      .snow {
+        z-index: 1;
+      }
+      .stick {
+        z-index: 0;
+      }
+      .snow b {
+        position: absolute;
+        top: -10px;
+        border-radius: 50%;
+        background: #fff;
+        opacity: 0.85;
+        filter: blur(0.4px);
+        animation: fall linear infinite;
+      }
+      @keyframes fall {
+        to {
+          transform: translateY(105vh) translateX(30px);
+        }
+      }
+      .stick span {
+        position: absolute;
+        opacity: 0.85;
+        filter: drop-shadow(0 0 8px rgba(255, 209, 102, 0.8));
+        animation: flt 5s ease-in-out infinite alternate;
+      }
+      @keyframes flt {
+        to {
+          transform: translateY(-16px) rotate(8deg);
+        }
+      }
+      main {
+        position: relative;
+        z-index: 2;
+        max-width: 480px;
+        margin: 0 auto;
+        padding: 38px 18px 40px;
+      }
+      .hdr {
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        gap: 10px;
+        font-size: 36px;
+        filter: drop-shadow(0 0 8px rgba(255, 209, 102, 0.7));
+      }
+      .hdr .ic {
+        animation: bob 2.4s ease-in-out infinite;
+      }
+      .hdr i:nth-child(2n) .ic {
+        animation-delay: 0.5s;
+      }
+      .hdr i:nth-child(3) {
+        font-size: 1.5em;
+      }
+      .hdr i:nth-child(2),
+      .hdr i:nth-child(4) {
+        font-size: 1.15em;
+      }
+      .tag {
+        text-align: center;
+        font-size: 12px;
+        letter-spacing: 3px;
+        color: var(--gold);
+        margin: 10px 0 0;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: 30px;
+        text-align: center;
+        margin: 6px 0 10px;
+        line-height: 1.25;
+        color: #fff7ee;
+        text-shadow: 0 0 14px rgba(255, 209, 102, 0.5);
+      }
+      .ry {
+        position: relative;
+        display: inline-block;
+        font-size: 1.25em;
+        font-weight: bold;
+        padding: 0 6px;
+        background: linear-gradient(
+          90deg,
+          #ff8a9a,
+          #ffd166,
+          #9af0b4,
+          #8fd3ff,
+          #d6a8ff
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        text-shadow: none;
+        filter: drop-shadow(0 0 10px rgba(255, 209, 102, 0.7));
+      }
+      .ry .rh {
+        position: absolute;
+        left: -14px;
+        top: -16px;
+        font-size: 0.55em;
+        transform: rotate(-20deg);
+      }
+      .ry .rs {
+        position: absolute;
+        right: -12px;
+        top: -6px;
+        font-size: 0.38em;
+        animation: tw 1.6s infinite;
+      }
+      .sub {
+        text-align: center;
+        opacity: 0.9;
+        margin: 0 0 26px;
+      }
+      .card {
+        position: relative;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1.5px solid rgba(255, 214, 102, 0.45);
+        border-radius: 22px;
+        padding: 22px 18px 18px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 28px rgba(255, 209, 102, 0.2);
+        animation: pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+        margin-top: 14px;
+      }
+      .card::before {
+        content: "";
+        position: absolute;
+        left: 20px;
+        right: 20px;
+        top: 0;
+        height: 5px;
+        border-radius: 0 0 6px 6px;
+        background: repeating-linear-gradient(
+          135deg,
+          #e63950 0 7px,
+          #fff 7px 14px
+        );
+        box-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+      }
+      @keyframes pop {
+        from {
+          opacity: 0;
+          transform: translateY(24px) scale(0.95);
+        }
+      }
+      .stk {
+        position: absolute;
+        top: -26px;
+        right: -4px;
+        font-size: 46px;
+        animation: bob 2s ease-in-out infinite;
+        filter: drop-shadow(0 0 10px rgba(255, 209, 102, 0.9));
+      }
+      .stk.l {
+        left: -4px;
+        right: auto;
+        animation-delay: 0.6s;
+      }
+      @keyframes bob {
+        50% {
+          transform: translateY(-6px) rotate(-8deg);
+        }
+      }
+      .barw {
+        position: relative;
+        padding-top: 18px;
+        margin-bottom: 6px;
+      }
+      .bar {
+        height: 10px;
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.15);
+        overflow: hidden;
+      }
+      .bar div {
+        height: 100%;
+        width: 0;
+        background: repeating-linear-gradient(
+          45deg,
+          #e63950 0 10px,
+          #fff 10px 20px
+        );
+        transition: width 0.4s;
+        box-shadow: 0 0 10px var(--red);
+      }
+      #rider {
+        position: absolute;
+        top: -8px;
+        left: 4%;
+        font-size: 28px;
+        transform: translateX(-50%);
+        transition: left 0.4s;
+        filter: drop-shadow(0 0 6px rgba(255, 209, 102, 0.8));
+      }
+      .cnt {
+        font-size: 13px;
+        opacity: 0.8;
+        margin-bottom: 12px;
+      }
+      .q {
+        font-size: 19px;
+        font-weight: bold;
+        margin: 0 0 16px;
+        line-height: 1.4;
+      }
+      .opt,
+      .btn {
+        display: block;
+        width: 100%;
+        text-align: left;
+        font: inherit;
+        color: var(--text);
+        background: rgba(0, 0, 0, 0.28);
+        border: 2px solid transparent;
+        border-radius: 14px;
+        padding: 13px 15px;
+        margin-bottom: 10px;
+        cursor: pointer;
+      }
+      .opt {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        position: relative;
+        overflow: hidden;
+        padding-left: 26px;
+        animation: slide 0.4s both;
+      }
+      .opt::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 10px;
+        background: repeating-linear-gradient(
+          135deg,
+          #e63950 0 6px,
+          #fff 6px 12px
+        );
+      }
+      @keyframes slide {
+        from {
+          opacity: 0;
+          transform: translateX(-18px);
+        }
+      }
+      .opt:hover,
+      .opt:active {
+        border-color: var(--gold);
+        box-shadow: 0 0 14px rgba(255, 209, 102, 0.5);
+      }
+      .opt.picked {
+        border-color: var(--gold);
+        background: rgba(255, 209, 102, 0.28);
+        animation: pk 0.35s;
+      }
+      @keyframes pk {
+        50% {
+          transform: scale(1.06);
+        }
+      }
+      .opt.dim {
+        opacity: 0.2;
+        transform: scale(0.95);
+        transition: 0.25s;
+      }
+      .oi {
+        font-size: 32px;
+        flex: none;
+        line-height: 0;
+        min-width: 36px;
+        display: flex;
+        justify-content: center;
+      }
+      .oi .ic {
+        animation: iw 2.4s ease-in-out infinite;
+        filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.35));
+      }
+      .oi.v1 .ic {
+        animation-name: ib;
+      }
+      .oi.v2 .ic {
+        animation-name: is;
+      }
+      .oi.v3 .ic {
+        animation-name: ij;
+      }
+      .opt:nth-child(2) .ic {
+        animation-delay: -0.6s;
+      }
+      .opt:nth-child(3) .ic {
+        animation-delay: -1.2s;
+      }
+      .opt:nth-child(4) .ic {
+        animation-delay: -1.8s;
+      }
+      .opt:hover .ic {
+        animation-duration: 0.45s;
+      }
+      .opt.picked .oi .ic {
+        animation: jump 0.5s ease;
+      }
+      .pp {
+        display: inline-flex;
+        align-items: flex-end;
+        gap: 2px;
+      }
+      @keyframes iw {
+        0%,
+        100% {
+          transform: rotate(-9deg);
+        }
+        50% {
+          transform: rotate(9deg);
+        }
+      }
+      @keyframes ib {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-5px);
+        }
+      }
+      @keyframes is {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2);
+        }
+      }
+      @keyframes ij {
+        0%,
+        100% {
+          transform: translateX(-3px);
+        }
+        50% {
+          transform: translateX(3px);
+        }
+      }
+      @keyframes jump {
+        30% {
+          transform: translateY(-16px) rotate(-14deg) scale(1.35);
+        }
+        60% {
+          transform: translateY(0) rotate(10deg) scale(1.2);
+        }
+      }
+      .btn {
+        text-align: center;
+        font-weight: bold;
+        border: 3px solid transparent;
+        background:
+          linear-gradient(var(--red), #b0213a) padding-box,
+          repeating-linear-gradient(45deg, #fff 0 8px, var(--red) 8px 16px)
+            border-box;
+        margin-top: 14px;
+        animation: pulse 1.8s infinite;
+        box-shadow: 0 0 18px rgba(230, 57, 80, 0.6);
+      }
+      @keyframes pulse {
+        50% {
+          transform: scale(1.03);
+        }
+      }
+      input,
+      textarea {
+        width: 100%;
+        font: inherit;
+        padding: 13px;
+        border-radius: 14px;
+        border: 2px solid var(--gold);
+        background: rgba(0, 0, 0, 0.3);
+        color: var(--text);
+        margin-bottom: 6px;
+        resize: none;
+      }
+      .why {
+        font-size: 15px;
+        line-height: 1.55;
+        margin: 0 0 14px;
+        opacity: 0.95;
+      }
+      .hint {
+        min-height: 20px;
+        font-size: 14px;
+        color: #ff9aa8;
+        margin: 2px 0;
+      }
+      .safe {
+        font-size: 14px;
+        line-height: 1.5;
+        background: rgba(94, 224, 138, 0.14);
+        border-radius: 12px;
+        padding: 10px 12px;
+        margin: 10px 0 0;
+      }
+      .scale {
+        margin: 12px 0 0;
+        font-size: 13.5px;
+        line-height: 1.7;
+        background: rgba(0, 0, 0, 0.25);
+        border-radius: 12px;
+        padding: 10px 12px;
+      }
+      .sc-t {
+        font-weight: bold;
+        margin-bottom: 6px;
+      }
+      .sr {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 6px 10px;
+        margin: 5px 0;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.07);
+        border-left: 4px solid var(--c);
+        box-shadow: 0 0 10px -3px var(--c);
+      }
+      .sr b {
+        color: var(--c);
+        min-width: 58px;
+      }
+      .shake {
+        animation: shk 0.4s;
+      }
+      @keyframes shk {
+        25% {
+          transform: translateX(-8px);
+        }
+        75% {
+          transform: translateX(8px);
+        }
+      }
+      .back {
+        background: none;
+        border: 0;
+        color: var(--text);
+        opacity: 0.75;
+        font: inherit;
+        padding: 8px 0;
+        cursor: pointer;
+        margin-top: 4px;
+        text-decoration: underline dotted;
+      }
+      .chip {
+        display: inline-block;
+        margin: 0 6px 8px 0;
+        padding: 8px 12px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 214, 102, 0.6);
+        background: rgba(255, 255, 255, 0.1);
+        color: var(--text);
+        font: inherit;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      .big {
+        font-size: 64px;
+        text-align: center;
+        font-weight: bold;
+        color: var(--gold);
+        margin: 6px 0;
+        text-shadow: 0 0 20px rgba(255, 209, 102, 0.8);
+      }
+      .title {
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 6px;
+      }
+      .sheet {
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 14px;
+        padding: 12px 14px;
+        margin: 14px 0;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      .sheet span {
+        opacity: 0.7;
+      }
+      .note {
+        text-align: center;
+        font-size: 14px;
+        opacity: 0.9;
+      }
+      .gc {
+        position: relative;
+        background: linear-gradient(#fffaf0, #fff1dc);
+        color: #5b1a26;
+        border-radius: 18px;
+        margin: 22px 6px 18px;
+        overflow: hidden;
+        transform: rotate(-1deg);
+        animation: pop 0.7s both;
+        font-family: Georgia, "Times New Roman", serif;
+        box-shadow:
+          0 0 0 4px #e63950,
+          0 0 0 7px #fffaf0,
+          0 0 28px 8px rgba(255, 209, 102, 0.5);
+      }
+      .gc .band {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        background: repeating-linear-gradient(
+          45deg,
+          #e63950 0 12px,
+          #c92d44 12px 24px
+        );
+        color: #fff;
+        padding: 12px 10px;
+        font-size: 17px;
+        letter-spacing: 3px;
+        font-weight: bold;
+      }
+      .gc .band .ic {
+        width: 28px;
+        height: 28px;
+      }
+      .gc .to {
+        padding: 16px 22px 0;
+        font-style: italic;
+        opacity: 0.75;
+      }
+      .gc .body {
+        padding: 8px 24px 4px;
+        font-size: 20px;
+        line-height: 1.55;
+        text-align: center;
+        word-break: break-word;
+      }
+      .gc .sig {
+        text-align: right;
+        padding: 8px 24px 0;
+        font-style: italic;
+        font-size: 17px;
+      }
+      .gc .row {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        padding: 14px 0 18px;
+        font-size: 30px;
+      }
+      .gc .dots {
+        height: 6px;
+        margin: 0 22px;
+        background: radial-gradient(circle, #e63950 2px, transparent 2.5px) 0
+          0/14px 6px repeat-x;
+        opacity: 0.5;
+      }
+      .conf {
+        position: fixed;
+        top: -30px;
+        z-index: 9;
+        pointer-events: none;
+        animation: cf 2.8s ease-in forwards;
+      }
+      @keyframes cf {
+        to {
+          transform: translateY(115vh) rotate(540deg);
+        }
+      }
+      .spk {
+        position: fixed;
+        z-index: 8;
+        pointer-events: none;
+        font-size: 18px;
+        animation: spk 0.7s ease-out forwards;
+      }
+      @keyframes spk {
+        to {
+          transform: translate(var(--dx), var(--dy)) scale(0.3);
+          opacity: 0;
+        }
+      }
+      .card.out {
+        animation: outL 0.28s ease-in forwards !important;
+      }
+      @keyframes outL {
+        to {
+          opacity: 0;
+          transform: perspective(900px) rotateY(-80deg) scale(0.95);
+        }
+      }
+      @keyframes inR {
+        from {
+          opacity: 0;
+          transform: perspective(900px) rotateY(80deg) scale(0.95);
+        }
+      }
+      .flash {
+        position: fixed;
+        inset: 0;
+        z-index: 7;
+        pointer-events: none;
+        background: radial-gradient(
+          circle at 50% 45%,
+          rgba(255, 209, 102, 0.38),
+          transparent 62%
+        );
+        animation: fl 0.6s ease-out forwards;
+      }
+      @keyframes fl {
+        from {
+          opacity: 0;
+        }
+        30% {
+          opacity: 1;
+        }
+        to {
+          opacity: 0;
+        }
+      }
+      .bk {
+        position: fixed;
+        z-index: 7;
+        pointer-events: none;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          #fff6c9,
+          #ffd166 60%,
+          transparent 70%
+        );
+        animation: bkk 1s ease-out forwards;
+      }
+      @keyframes bkk {
+        to {
+          transform: translateY(-60vh);
+          opacity: 0;
+        }
+      }
+      .tree {
+        position: relative;
+        width: min(300px, 84%);
+        margin: 8px auto 12px;
+        aspect-ratio: 300/360;
+      }
+      .tree::before {
+        content: "";
+        position: absolute;
+        inset: 6% -8% 0;
+        background: radial-gradient(
+          circle at 50% 55%,
+          rgba(255, 209, 102, 0.25),
+          transparent 65%
+        );
+      }
+      .tree svg.tr {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: block;
+        overflow: visible;
+      }
+      .gl {
+        fill: none;
+        stroke: #ffd166;
+        stroke-width: 3.6;
+        stroke-linecap: round;
+        stroke-dasharray: 0.1 11;
+        animation: gw 1.8s infinite;
+      }
+      .gl.r {
+        stroke: #ff6b81;
+        animation-delay: 0.9s;
+      }
+      @keyframes gw {
+        50% {
+          opacity: 0.3;
+        }
+      }
+      .o {
+        animation: gw 2.2s infinite;
+      }
+      .st {
+        animation: gw 1.6s infinite;
+      }
+      .tgw {
+        position: absolute;
+        transform: translateX(-50%);
+        z-index: 2;
+      }
+      .tg {
+        width: 42px;
+        height: 30px;
+        border: 2px solid var(--c);
+        border-radius: 5px;
+        background: #fffaf0;
+        color: #7a1f2b;
+        font:
+          bold 9px/1.1 Georgia,
+          serif;
+        position: relative;
+        transform-origin: 50% -10px;
+        animation: swing 3s ease-in-out infinite;
+        box-shadow: 0 0 10px var(--c);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .tg::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: -10px;
+        width: 1.5px;
+        height: 10px;
+        background: #ffd166;
+      }
+      .tg .ic {
+        width: 15px;
+        height: 15px;
+      }
+      @keyframes swing {
+        0%,
+        100% {
+          transform: rotate(-5deg);
+        }
+        50% {
+          transform: rotate(5deg);
+        }
+      }
+      .tg.ph,
+      .tg.me {
+        width: 58px;
+        height: 40px;
+        font-size: 10px;
+      }
+      .tg.ph {
+        border-style: dashed;
+        background: rgba(255, 246, 201, 0.18);
+        color: #fff3c4;
+        animation:
+          swing 3s ease-in-out infinite,
+          gw 1.4s infinite;
+      }
+      .tg.me {
+        background: #fff3c4;
+        animation:
+          dropIn 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) both,
+          swing 3s 0.9s ease-in-out infinite;
+      }
+      @keyframes dropIn {
+        from {
+          transform: translateY(-150px) rotate(-14deg);
+          opacity: 0;
+        }
+      }
+      #mute {
+        position: fixed;
+        right: 10px;
+        top: calc(26px + env(safe-area-inset-top, 0px));
+        z-index: 7;
+        background: rgba(0, 0, 0, 0.45);
+        border: 0;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #mute .sl {
+        display: none;
+      }
+      #mute.off .sl {
+        display: inline;
+      }
+      #mute.off .ic {
+        opacity: 0.55;
+      }
+      .hide {
+        display: none;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-hat" viewBox="0 0 64 64">
+          <path d="M10 46C10 28 20 14 36 12c6 8 10 20 18 34z" fill="#e63950" />
+          <rect x="6" y="42" width="52" height="12" rx="6" fill="#fff" />
+          <circle cx="38" cy="12" r="7" fill="#fff" />
+        </symbol>
+        <symbol id="i-deer" viewBox="0 0 64 64">
+          <g
+            fill="none"
+            stroke="#d9a15f"
+            stroke-width="3"
+            stroke-linecap="round"
+          >
+            <path
+              d="M22 22L16 8M16 8L10 12M17 13L12 20M42 22L48 8M48 8L54 12M47 13L52 20"
+            />
+          </g>
+          <ellipse
+            cx="14"
+            cy="34"
+            rx="6"
+            ry="4"
+            fill="#a9682c"
+            transform="rotate(-25 14 34)"
+          />
+          <ellipse
+            cx="50"
+            cy="34"
+            rx="6"
+            ry="4"
+            fill="#a9682c"
+            transform="rotate(25 50 34)"
+          />
+          <ellipse cx="32" cy="38" rx="16" ry="18" fill="#b9793a" />
+          <ellipse cx="32" cy="47" rx="10" ry="8" fill="#ecc79d" />
+          <circle cx="25" cy="34" r="2.6" fill="#2b1a0f" />
+          <circle cx="39" cy="34" r="2.6" fill="#2b1a0f" />
+          <circle cx="32" cy="46" r="4.5" fill="#e63950" />
+        </symbol>
+        <symbol id="i-snow" viewBox="0 0 64 64">
+          <circle cx="32" cy="46" r="15" fill="#fff" />
+          <circle cx="32" cy="26" r="11" fill="#fff" />
+          <rect x="21" y="14" width="22" height="4" rx="2" fill="#2b2b3a" />
+          <rect x="25" y="4" width="14" height="11" rx="2" fill="#2b2b3a" />
+          <circle cx="28" cy="25" r="1.7" fill="#222" />
+          <circle cx="36" cy="25" r="1.7" fill="#222" />
+          <path d="M32 27l9 3-9 1.5z" fill="#f4892a" />
+          <circle cx="32" cy="42" r="2" fill="#222" />
+          <circle cx="32" cy="50" r="2" fill="#222" />
+          <path
+            d="M21 36q11 7 22 0"
+            stroke="#e63950"
+            stroke-width="4"
+            fill="none"
+          />
+        </symbol>
+        <symbol id="i-sock" viewBox="0 0 64 64">
+          <path
+            d="M22 6h20v28l12 8a9 9 0 0 1-5 16c-4 0-7-2-10-4L22 44z"
+            fill="#e63950"
+          />
+          <rect x="20" y="6" width="24" height="10" rx="3" fill="#fff" />
+          <path d="M22 28h20" stroke="#fff" stroke-width="3" />
+        </symbol>
+        <symbol id="i-cookie" viewBox="0 0 64 64">
+          <circle cx="32" cy="14" r="9" fill="#c8823f" />
+          <path
+            d="M14 26h36l-2 8H40l6 22h-8l-6-12-6 12h-8l6-22H16z"
+            fill="#c8823f"
+          />
+          <circle cx="29" cy="13" r="1.5" fill="#fff" />
+          <circle cx="35" cy="13" r="1.5" fill="#fff" />
+          <path
+            d="M28 18q4 3 8 0"
+            stroke="#fff"
+            stroke-width="1.6"
+            fill="none"
+          />
+          <circle cx="32" cy="32" r="2" fill="#e63950" />
+          <circle cx="32" cy="40" r="2" fill="#e63950" />
+        </symbol>
+        <symbol id="i-bell" viewBox="0 0 64 64">
+          <path
+            d="M32 8c-10 0-16 8-16 20 0 10-4 14-6 18h44c-2-4-6-8-6-18 0-12-6-20-16-20z"
+            fill="#ffd166"
+          />
+          <circle cx="32" cy="52" r="6" fill="#e0a82e" />
+          <circle cx="32" cy="8" r="3" fill="#e0a82e" />
+          <path
+            d="M22 26q-2 8-6 16"
+            stroke="#fff6c9"
+            stroke-width="3"
+            fill="none"
+            stroke-linecap="round"
+            opacity=".7"
+          />
+        </symbol>
+        <symbol id="i-tree" viewBox="0 0 64 64">
+          <path
+            d="M32 8l14 18H38l12 16H38l12 14H14l12-14H14l12-16H18z"
+            fill="#2fa36b"
+          />
+          <rect x="28" y="54" width="8" height="8" fill="#8a5a2b" />
+          <circle cx="26" cy="36" r="2.6" fill="#e63950" />
+          <circle cx="38" cy="46" r="2.6" fill="#ffd166" />
+          <circle cx="32" cy="24" r="2.4" fill="#fff3c4" />
+          <path d="M32 0l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" fill="#ffd166" />
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 64 64">
+          <path
+            d="M32 4l8 18 20 2-15 13 5 19-18-10-18 10 5-19L4 24l20-2z"
+            fill="#ffd166"
+          />
+        </symbol>
+        <symbol id="i-flake" viewBox="0 0 64 64">
+          <g
+            stroke="#cfeaff"
+            stroke-width="4"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path d="M32 6v52M9.5 19l45 26M9.5 45l45-26" />
+            <path d="M26 10l6 6 6-6M26 54l6-6 6 6" />
+          </g>
+        </symbol>
+        <symbol id="i-cane" viewBox="0 0 64 64">
+          <path
+            d="M24 58V24a12 12 0 0 1 24 0"
+            fill="none"
+            stroke="#fff"
+            stroke-width="9"
+            stroke-linecap="round"
+          />
+          <path
+            d="M24 58V24a12 12 0 0 1 24 0"
+            fill="none"
+            stroke="#e63950"
+            stroke-width="9"
+            stroke-linecap="round"
+            stroke-dasharray="6 7"
+          />
+        </symbol>
+        <symbol id="i-cup" viewBox="0 0 64 64">
+          <path
+            d="M10 24h36v12a16 16 0 0 1-16 16h-4A16 16 0 0 1 10 36z"
+            fill="#fff"
+          />
+          <path
+            d="M13 28h30v8a13 13 0 0 1-13 13h-4a13 13 0 0 1-13-13z"
+            fill="currentColor"
+          />
+          <path
+            d="M46 28h3a7 7 0 0 1 0 14h-5"
+            fill="none"
+            stroke="#fff"
+            stroke-width="4"
+          />
+          <path
+            d="M22 8q-4 5 0 9M32 6q-4 6 0 11M42 8q-4 5 0 9"
+            stroke="#fff"
+            stroke-width="3"
+            fill="none"
+            stroke-linecap="round"
+            opacity=".8"
+          />
+          <rect
+            x="8"
+            y="54"
+            width="42"
+            height="4"
+            rx="2"
+            fill="#fff"
+            opacity=".7"
+          />
+        </symbol>
+        <symbol id="i-sw" viewBox="0 0 64 64">
+          <rect
+            x="6"
+            y="12"
+            width="16"
+            height="40"
+            rx="6"
+            style="fill: var(--a)"
+          />
+          <rect
+            x="24"
+            y="12"
+            width="16"
+            height="40"
+            rx="6"
+            style="fill: var(--b)"
+          />
+          <rect
+            x="42"
+            y="12"
+            width="16"
+            height="40"
+            rx="6"
+            style="fill: var(--c)"
+          />
+        </symbol>
+        <symbol id="i-pe" viewBox="0 0 64 64">
+          <circle cx="32" cy="16" r="10" fill="currentColor" />
+          <path d="M12 60c0-17 8-27 20-27s20 10 20 27z" fill="currentColor" />
+        </symbol>
+        <symbol id="i-camera" viewBox="0 0 64 64">
+          <rect
+            x="6"
+            y="18"
+            width="52"
+            height="36"
+            rx="8"
+            fill="currentColor"
+          />
+          <rect
+            x="20"
+            y="10"
+            width="14"
+            height="10"
+            rx="3"
+            fill="currentColor"
+          />
+          <circle cx="32" cy="36" r="13" fill="#fff" />
+          <circle cx="32" cy="36" r="8" fill="#243b4a" />
+          <circle cx="48" cy="26" r="2.5" fill="#fff" />
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 64 64">
+          <path d="M44 8a26 26 0 1 0 12 40A22 22 0 0 1 44 8z" fill="#ffd166" />
+          <circle cx="52" cy="14" r="2" fill="#fff" />
+          <circle cx="58" cy="26" r="1.5" fill="#fff" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="12" fill="#ffd166" />
+          <g stroke="#ffd166" stroke-width="4" stroke-linecap="round">
+            <path
+              d="M32 6v8M32 50v8M6 32h8M50 32h8M14 14l6 6M44 44l6 6M14 50l6-6M44 20l6-6"
+            />
+          </g>
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 64 64">
+          <path
+            d="M8 12h20q4 0 4 4v36q0-4-4-4H8zM56 12H36q-4 0-4 4v36q0-4 4-4h20z"
+            fill="#fff"
+          />
+          <path
+            d="M12 20h14M12 28h14M38 20h14M38 28h14"
+            stroke="#e63950"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+        </symbol>
+        <symbol id="i-plant" viewBox="0 0 64 64">
+          <path d="M20 40h24l-3 18H23z" fill="#c8823f" />
+          <path
+            d="M32 40C30 26 22 20 12 20c0 12 8 20 20 20zM32 40c2-14 10-22 22-22 0 14-8 22-22 22z"
+            fill="#2fa36b"
+          />
+          <path d="M32 40V14" stroke="#1d7a4e" stroke-width="3" />
+        </symbol>
+        <symbol id="i-lamp" viewBox="0 0 64 64">
+          <circle cx="32" cy="24" r="22" fill="#ffd166" opacity=".22" />
+          <path
+            d="M26 58h12M32 58V24"
+            stroke="#c8823f"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+          <path d="M18 24l6-14h16l6 14z" fill="#ffd166" />
+        </symbol>
+        <symbol id="i-alarm" viewBox="0 0 64 64">
+          <circle cx="14" cy="14" r="7" fill="#e63950" />
+          <circle cx="50" cy="14" r="7" fill="#e63950" />
+          <circle cx="32" cy="36" r="21" fill="#fff" />
+          <circle cx="32" cy="36" r="16" fill="#fff3c4" />
+          <path
+            d="M32 26v10l8 5"
+            stroke="#e63950"
+            stroke-width="4"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </symbol>
+        <symbol id="i-phones" viewBox="0 0 64 64">
+          <path
+            d="M12 40V32a20 20 0 0 1 40 0v8"
+            fill="none"
+            stroke="#fff"
+            stroke-width="5"
+          />
+          <rect x="8" y="38" width="12" height="18" rx="5" fill="#e63950" />
+          <rect x="44" y="38" width="12" height="18" rx="5" fill="#e63950" />
+        </symbol>
+        <symbol id="i-flame" viewBox="0 0 64 64">
+          <path
+            d="M32 6c2 12 16 18 16 34a16 16 0 0 1-32 0c0-8 5-12 8-18 2 5 5 6 8 4-2-6-1-12 0-20z"
+            fill="#ff7a3d"
+          />
+          <path
+            d="M32 30c1 6 8 9 8 16a8 8 0 0 1-16 0c0-5 4-7 8-16z"
+            fill="#ffd166"
+          />
+        </symbol>
+      </defs>
+    </svg>
+
+    <div class="lights" id="lights"></div>
+    <button id="mute" aria-label="Bật tắt âm thanh">
+      <span data-ic="bell"></span>
+    </button>
+    <div class="stick" id="stick"></div>
+    <div class="snow" id="snow"></div>
+    <main>
+      <div class="hdr">
+        <i data-ic="hat"></i><i data-ic="deer"></i><i data-ic="tree"></i
+        ><i data-ic="snow"></i><i data-ic="star"></i>
+      </div>
+      <p class="tag">Số đặc biệt Giáng Sinh</p>
+      <h1>
+        Bản tin cuối năm<br />của
+        <span class="ry"
+          ><i class="rh" data-ic="hat"></i>Ryan<i class="rs" data-ic="star"></i
+        ></span>
+      </h1>
+      <p class="sub">Bạn có lọt top bestie của mình không?</p>
+
+      <div class="card" id="start">
+        <span class="stk" data-ic="hat"></span
+        ><span class="stk l" data-ic="deer"></span>
+        <p class="why">
+          Cuối năm rồi nên mình làm bài test nhỏ này để xem hai đứa mình thân
+          nhau cỡ nào và hiểu nhau đến đâu. Chỉ là cho vui thôi nha!
+        </p>
+        <p class="q">Nhập tên của bạn để ghi điểm nhé</p>
+        <input
+          id="name"
+          placeholder="Tên của bạn"
+          maxlength="30"
+          autocomplete="off"
+        />
+        <div class="hint" id="hint"></div>
+        <div class="safe">
+          Kết quả chỉ mình mình xem thôi, không đăng ở đâu hết nên bạn cứ làm
+          thật thoải mái nha. Làm điểm cao thì có thưởng đó.
+        </div>
+        <div class="scale">
+          <div class="sc-t">Thang điểm</div>
+          <div class="sr" style="--c: #ffd166">
+            <b>95–100</b><span>Thân nhất, hiểu mình rất rõ</span>
+          </div>
+          <div class="sr" style="--c: #5ee08a">
+            <b>85–94</b><span>Rất thân, hiểu mình khá nhiều</span>
+          </div>
+          <div class="sr" style="--c: #ff8a9a">
+            <b>75–84</b><span>Thân, hiểu mình ở mức ổn</span>
+          </div>
+        </div>
+        <button class="btn" id="go">Bắt đầu thử thách</button>
+      </div>
+
+      <div class="card hide" id="quiz">
+        <span class="stk" id="stk"></span>
+        <div class="barw">
+          <div class="bar"><div id="fill"></div></div>
+          <span id="rider"></span>
+        </div>
+        <div class="cnt" id="cnt"></div>
+        <p class="q" id="qtext"></p>
+        <div id="opts"></div>
+        <button class="back" id="back">← Quay lại</button>
+      </div>
+
+      <div class="card hide" id="wish">
+        <span class="stk" data-ic="bell"></span
+        ><span class="stk l" data-ic="snow"></span>
+        <div class="tree" id="tree"></div>
+        <p class="q">Bạn có muốn gửi điều gì đó với mình không?</p>
+        <div id="chips"></div>
+        <textarea
+          id="msg"
+          rows="3"
+          maxlength="100"
+          placeholder="Viết gì cũng được nha..."
+        ></textarea>
+        <button class="btn" id="send">Gửi lên cây thông</button>
+        <button class="back" id="back2">← Quay lại câu trước</button>
+      </div>
+
+      <div class="card hide" id="result">
+        <span class="stk" data-ic="tree"></span
+        ><span class="stk l" data-ic="sock"></span>
+        <div class="title" id="rtitle"></div>
+        <div class="big" id="score"></div>
+        <p class="note" id="rmsg"></p>
+        <div id="xcard"></div>
+        <div class="sheet" id="sheet"></div>
+        <p class="note">
+          Chụp màn hình bảng này gửi cho mình để mình xem bạn đứng hạng mấy nhé!
+        </p>
+        <button class="btn" id="copy">Sao chép mã gửi mình</button>
+      </div>
+    </main>
+
+    <script>
+      var Q = [
+        {
+          q: "Noel này theo bạn mình sẽ làm gì?",
+          o: [
+            "Lượn phố, tụ tập ăn uống",
+            "Ở nhà trùm chăn cày phim",
+            "Cà phê, ngồi ôn bài chill chill",
+          ],
+          i: ["pp:1:1", "moon", "book"],
+          k: "Noel của mình",
+        },
+        {
+          q: "Mùa đông, mình thích đi dạo ở đâu nhất?",
+          o: [
+            "Phố cổ, đèn vàng ấm",
+            "Công viên, rừng thông xanh",
+            "Nơi sáng sủa, thoáng trắng",
+            "Phố đêm, ánh đèn lung linh",
+          ],
+          i: ["lamp", "plant", "sun", "moon"],
+          k: "Nơi mình hay đi dạo",
+        },
+        {
+          q: "Đồ uống mùa lạnh, mình sẽ gọi món nào trước?",
+          o: [
+            "Cacao / trà sữa nướng",
+            "Matcha",
+            "Trà trái cây tươi",
+            "Cà phê đen",
+          ],
+          i: ["cup:#8a5a3b", "cup:#7fb069", "cup:#ff8a5c", "cup:#2b1d17"],
+          k: "Đồ uống của mình",
+        },
+        {
+          q: "Góc bàn của mình mà thêm đồ Noel, bạn đoán mình chọn gì?",
+          o: [
+            "Nến thơm và cuốn sổ nâu",
+            "Chậu cây xanh nhỏ xinh",
+            "Nơ đỏ và vòng lá Noel",
+            "Dây đèn trắng lấp lánh",
+          ],
+          i: ["book", "plant", "bell", "star"],
+          k: "Góc bàn của mình",
+        },
+        {
+          q: "Mình thuộc hệ học bài nào?",
+          o: ["Chăm chỉ ôn sớm", "Vừa học vừa chơi", "Nước tới chân mới nhảy"],
+          i: ["alarm", "phones", "flame"],
+          k: "Hệ học bài",
+        },
+        {
+          q: "Chọn cho mình một cái cốc nước mới, màu nào hợp vibe mình nhất?",
+          o: [
+            "Xanh rêu / xanh lá",
+            "Nâu cà phê",
+            "Đen / xám cơ bản",
+            "Be / kem nhẹ nhàng",
+          ],
+          i: ["cup:#6b7f4a", "cup:#8a5a3b", "cup:#4b4b52", "cup:#e8d9c0"],
+          k: "Màu cốc cho mình",
+        },
+        {
+          q: "Ngồi chung ghế dài ở quán lẩu, dáng ai nhỏ gọn hơn?",
+          o: [
+            "Mình nhỏ hơn nhiều",
+            "Mình nhỏ hơn một chút",
+            "Tương đương nhau",
+            "Bạn nhỏ hơn mình",
+          ],
+          i: ["pp:.6:1", "pp:.8:1", "pp:1:1", "pp:1:.7"],
+          k: "Dáng so với mình",
+        },
+        {
+          q: "Chụp ảnh đi chơi Noel, mình hay chỉnh filter kiểu nào?",
+          o: [
+            "Ấm vintage, tông nâu vàng",
+            "Tươi mát, tông xanh",
+            "Trắng sáng tinh khôi",
+            "Film tối, ngầu ngầu",
+          ],
+          i: [
+            "camera:#d9a05b",
+            "camera:#5bb5a2",
+            "camera:#f2f2f2",
+            "camera:#3a3a44",
+          ],
+          k: "Filter của mình",
+        },
+        {
+          q: "Hai đứa đứng cạnh nhau, mình cao hơn bạn khoảng bao nhiêu?",
+          o: [
+            "Hơn 10cm",
+            "Khoảng 5–10cm",
+            "Gần như bằng nhau",
+            "Bạn cao hơn mình",
+          ],
+          i: ["pp:1:.72", "pp:1:.88", "pp:1:1", "pp:.86:1"],
+          k: "Chiều cao so với mình",
+        },
+        {
+          q: "Mình mê tone đất ấm, còn bạn hay chọn tone nào hơn?",
+          o: [
+            "Đen – trắng",
+            "Xanh rêu – xanh navy",
+            "Be – pastel",
+            "Nâu đất – đỏ đô giống mình",
+          ],
+          i: [
+            "sw:#111111:#888888:#ffffff",
+            "sw:#4a5d3a:#2f6b4a:#1f3552",
+            "sw:#e8d9c0:#f4b6c2:#ffffff",
+            "sw:#8a5a3b:#b9793a:#8c1d2f",
+          ],
+          k: "Tone của bạn",
+        },
+      ];
+      var KEY = { 0: 0, 2: 1 };
+      var ST = [
+        "deer",
+        "hat",
+        "snow",
+        "sock",
+        "cookie",
+        "bell",
+        "tree",
+        "star",
+        "flake",
+        "cane",
+      ];
+      var W = [
+        "Giáng sinh an lành nha!",
+        "Cảm ơn vì luôn bên mình",
+        "Năm mới cùng quậy tiếp nhé",
+        "Mãi là bestie nha",
+      ];
+      var i = 0,
+        ans = [],
+        code = [],
+        name = "",
+        msg = "",
+        FULL = "",
+        lock = 0,
+        AC = null,
+        muted = false;
+      function $(x) {
+        return document.getElementById(x);
+      }
+      function ic(n) {
+        return (
+          '<svg class="ic" viewBox="0 0 64 64"><use href="#i-' + n + '"/></svg>'
+        );
+      }
+      function oic(s) {
+        var a = s.split(":"),
+          n = a[0];
+        if (n === "sw")
+          return (
+            '<svg class="ic" viewBox="0 0 64 64" style="--a:' +
+            a[1] +
+            ";--b:" +
+            a[2] +
+            ";--c:" +
+            a[3] +
+            '"><use href="#i-sw"/></svg>'
+          );
+        if (n === "pp")
+          return (
+            '<span class="pp"><svg class="ic" style="font-size:' +
+            a[1] +
+            'em;color:#ffd166" viewBox="0 0 64 64"><use href="#i-pe"/></svg><svg class="ic" style="font-size:' +
+            a[2] +
+            'em;color:#fff3c4" viewBox="0 0 64 64"><use href="#i-pe"/></svg></span>'
+          );
+        return (
+          '<svg class="ic" viewBox="0 0 64 64"' +
+          (a[1] ? ' style="color:' + a[1] + '"' : "") +
+          '><use href="#i-' +
+          n +
+          '"/></svg>'
+        );
+      }
+      function fillIc() {
+        var a = document.querySelectorAll("[data-ic]");
+        for (var k = 0; k < a.length; k++) {
+          a[k].innerHTML = ic(a[k].getAttribute("data-ic"));
+        }
+      }
+      function show(id) {
+        ["start", "quiz", "wish", "result"].forEach(function (x) {
+          $(x).classList.toggle("hide", x !== id);
+        });
+        if (id === "wish") drawTree(false);
+      }
+      function esc(t) {
+        return String(t).replace(/[&<>"']/g, function (c) {
+          return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;",
+          }[c];
+        });
+      }
+      function b64(t) {
+        try {
+          return btoa(unescape(encodeURIComponent(t)));
+        } catch (e) {
+          return "";
+        }
+      }
+      function tone(f, t, d, v) {
+        if (muted || !AC) return;
+        [1, 2.76].forEach(function (m, k) {
+          var o = AC.createOscillator(),
+            g = AC.createGain(),
+            n = AC.currentTime + t;
+          o.frequency.value = f * m;
+          g.gain.setValueAtTime(0.0001, n);
+          g.gain.exponentialRampToValueAtTime((v || 0.15) / (k + 1), n + 0.01);
+          g.gain.exponentialRampToValueAtTime(0.0001, n + d);
+          o.connect(g);
+          g.connect(AC.destination);
+          o.start(n);
+          o.stop(n + d + 0.05);
+        });
+      }
+      function ding() {
+        tone(1318, 0, 0.5, 0.18);
+      }
+      function sparkle() {
+        tone(2093, 0, 0.3, 0.07);
+        tone(2349, 0.08, 0.3, 0.07);
+        tone(2637, 0.16, 0.35, 0.07);
+      }
+      function jingle() {
+        [523, 659, 784, 1047, 1319, 1568].forEach(function (f, n) {
+          tone(f, n * 0.11, 0.6, 0.14);
+        });
+        tone(1047, 0.75, 1.2, 0.12);
+        tone(1319, 0.75, 1.2, 0.1);
+        tone(1568, 0.75, 1.2, 0.1);
+      }
+
+      /* nhạc nền: Jingle Bells vui, có bass, hợp âm và tiếng lắc chuông */
+      var MG = null,
+        NB = null,
+        bgOn = false,
+        BT = 0.46;
+      var MEL = [
+        [659, 1],
+        [659, 1],
+        [659, 2],
+        [659, 1],
+        [659, 1],
+        [659, 2],
+        [659, 1],
+        [784, 1],
+        [523, 1.5],
+        [587, 0.5],
+        [659, 4],
+        [698, 1],
+        [698, 1],
+        [698, 1.5],
+        [698, 0.5],
+        [698, 1],
+        [659, 1],
+        [659, 1],
+        [659, 0.5],
+        [659, 0.5],
+        [659, 1],
+        [587, 1],
+        [587, 1],
+        [659, 1],
+        [587, 2],
+        [784, 2],
+        [659, 1],
+        [659, 1],
+        [659, 2],
+        [659, 1],
+        [659, 1],
+        [659, 2],
+        [659, 1],
+        [784, 1],
+        [523, 1.5],
+        [587, 0.5],
+        [659, 4],
+        [698, 1],
+        [698, 1],
+        [698, 1.5],
+        [698, 0.5],
+        [698, 1],
+        [659, 1],
+        [659, 1],
+        [659, 1],
+        [784, 1],
+        [784, 1],
+        [698, 1],
+        [587, 1],
+        [523, 4],
+      ];
+      var BAR = [0, 0, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 1, 0, 2, 0];
+      var CHD = [
+        [131, [262, 330, 392]],
+        [175, [349, 440, 523]],
+        [196, [294, 392, 494]],
+      ];
+      function env(o, g, n, v, d) {
+        g.gain.setValueAtTime(0.0001, n);
+        g.gain.exponentialRampToValueAtTime(v, n + 0.008);
+        g.gain.exponentialRampToValueAtTime(0.0001, n + d);
+        o.connect(g);
+        g.connect(MG);
+        o.start(n);
+        o.stop(n + d + 0.05);
+      }
+      function nt(f, t, d, v, ty) {
+        if (!AC || !MG) return;
+        var o = AC.createOscillator(),
+          g = AC.createGain();
+        o.type = ty;
+        o.frequency.value = f;
+        env(o, g, AC.currentTime + t, v, d);
+      }
+      function shk(t, v) {
+        var s = AC.createBufferSource(),
+          g = AC.createGain(),
+          h = AC.createBiquadFilter(),
+          n = AC.currentTime + t;
+        s.buffer = NB;
+        h.type = "highpass";
+        h.frequency.value = 6500;
+        g.gain.setValueAtTime(v, n);
+        g.gain.exponentialRampToValueAtTime(0.0001, n + 0.07);
+        s.connect(h);
+        h.connect(g);
+        g.connect(MG);
+        s.start(n);
+        s.stop(n + 0.1);
+      }
+      function bgm() {
+        if (!bgOn) return;
+        var t = 0.15,
+          b,
+          k,
+          c,
+          t0;
+        MEL.forEach(function (x) {
+          var d = Math.min(x[1] * BT, 0.9) + 0.2;
+          nt(x[0], t, d, 0.12, "triangle");
+          nt(x[0] * 2, t, d * 0.7, 0.035, "sine");
+          t += x[1] * BT;
+        });
+        for (b = 0; b < 16; b++) {
+          c = CHD[BAR[b]];
+          t0 = 0.15 + b * 4 * BT;
+          nt(c[0], t0, BT * 0.9, 0.14, "triangle");
+          nt(
+            BAR[b] === 2 ? c[0] : c[0] * 1.5,
+            t0 + 2 * BT,
+            BT * 0.9,
+            0.12,
+            "triangle",
+          );
+          [1, 3].forEach(function (q) {
+            c[1].forEach(function (f) {
+              nt(f, t0 + q * BT, 0.22, 0.035, "sine");
+            });
+          });
+          for (k = 0; k < 8; k++) shk(t0 + (k * BT) / 2, k % 2 ? 0.05 : 0.03);
+        }
+        setTimeout(bgm, 64 * BT * 1000);
+      }
+      function startBgm() {
+        if (bgOn || !AC) return;
+        MG = AC.createGain();
+        MG.gain.value = muted ? 0 : 1;
+        MG.connect(AC.destination);
+        var dl = AC.createDelay(),
+          fb = AC.createGain(),
+          wet = AC.createGain(),
+          d,
+          k;
+        dl.delayTime.value = 0.23;
+        fb.gain.value = 0.28;
+        wet.gain.value = 0.3;
+        MG.connect(wet);
+        wet.connect(dl);
+        dl.connect(fb);
+        fb.connect(dl);
+        dl.connect(AC.destination);
+        NB = AC.createBuffer(
+          1,
+          Math.floor(AC.sampleRate * 0.12),
+          AC.sampleRate,
+        );
+        d = NB.getChannelData(0);
+        for (k = 0; k < d.length; k++) d[k] = Math.random() * 2 - 1;
+        bgOn = true;
+        bgm();
+      }
+      function duck() {
+        if (MG && !muted) {
+          MG.gain.setTargetAtTime(0.15, AC.currentTime, 0.1);
+          setTimeout(function () {
+            if (MG && !muted) MG.gain.setTargetAtTime(1, AC.currentTime, 0.5);
+          }, 4200);
+        }
+      }
+
+      function boom() {
+        var e = ["flake", "tree", "star", "hat", "bell", "deer"];
+        for (var n = 0; n < 42; n++) {
+          var s = document.createElement("span");
+          s.className = "conf";
+          s.innerHTML = ic(e[n % 6]);
+          s.style.fontSize = 18 + Math.random() * 14 + "px";
+          s.style.left = Math.random() * 100 + "%";
+          s.style.animationDelay = Math.random() * 0.8 + "s";
+          document.body.appendChild(s);
+          (function (x) {
+            setTimeout(function () {
+              x.remove();
+            }, 4000);
+          })(s);
+        }
+      }
+      function sparks(b) {
+        var r = b.getBoundingClientRect();
+        for (var n = 0; n < 8; n++) {
+          var s = document.createElement("span");
+          s.className = "spk";
+          s.innerHTML = ic(n % 2 ? "star" : "flake");
+          s.style.left = r.left + r.width / 2 + "px";
+          s.style.top = r.top + r.height / 2 + "px";
+          var a = (n / 8) * 6.28;
+          s.style.setProperty("--dx", Math.cos(a) * 70 + "px");
+          s.style.setProperty("--dy", Math.sin(a) * 50 + "px");
+          document.body.appendChild(s);
+          (function (x) {
+            setTimeout(function () {
+              x.remove();
+            }, 800);
+          })(s);
+        }
+      }
+      function glow() {
+        var e = document.createElement("div");
+        e.className = "flash";
+        document.body.appendChild(e);
+        setTimeout(function () {
+          e.remove();
+        }, 700);
+        for (var n = 0; n < 12; n++) {
+          var d = document.createElement("span"),
+            z = 6 + Math.random() * 10;
+          d.className = "bk";
+          d.style.left = Math.random() * 100 + "%";
+          d.style.bottom = "-12px";
+          d.style.width = d.style.height = z + "px";
+          d.style.animationDelay = Math.random() * 0.25 + "s";
+          document.body.appendChild(d);
+          (function (x) {
+            setTimeout(function () {
+              x.remove();
+            }, 1300);
+          })(d);
+        }
+      }
+
+      function treeSVG() {
+        var s =
+          '<svg class="tr" viewBox="0 0 300 360"><defs><linearGradient id="tgh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b4a30"/><stop offset=".5" stop-color="#2fa36b"/><stop offset="1" stop-color="#0b4a30"/></linearGradient><radialGradient id="tgs"><stop offset="0" stop-color="#fff6c9"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient><radialGradient id="bl" cx=".35" cy=".3" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>';
+        s +=
+          '<ellipse cx="150" cy="342" rx="125" ry="14" fill="#fff" opacity=".9"/><path d="M118 304h64l-6 34h-52z" fill="#b0213a"/><rect x="114" y="300" width="72" height="9" rx="3" fill="#e63950"/><rect x="119" y="322" width="62" height="5" fill="#ffd166"/>';
+        var T = [
+            [190, 300, 112, 8],
+            [150, 250, 92, 7],
+            [108, 200, 72, 6],
+            [70, 150, 52, 5],
+            [40, 100, 34, 4],
+          ],
+          r = 7,
+          x,
+          w,
+          k,
+          sc,
+          q,
+          y,
+          hw,
+          t,
+          c;
+        function rnd() {
+          r = (r * 9301 + 49297) % 233280;
+          return r / 233280;
+        }
+        T.forEach(function (t) {
+          sc = "";
+          x = 150 + t[2];
+          w = (t[2] * 2) / t[3];
+          for (k = 0; k < t[3]; k++) {
+            sc +=
+              "Q" +
+              (x - w / 2) +
+              " " +
+              (t[1] + 11) +
+              " " +
+              (x - w) +
+              " " +
+              t[1];
+            x -= w;
+          }
+          s +=
+            '<path d="M150 ' +
+            (t[0] - 6) +
+            "L" +
+            (150 + t[2]) +
+            " " +
+            t[1] +
+            sc +
+            'Z" fill="url(#tgh)" stroke="#073b26" stroke-width="2" stroke-linejoin="round"/>';
+          s +=
+            '<path d="M' +
+            (150 + t[2]) +
+            " " +
+            t[1] +
+            sc +
+            '" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>';
+        });
+        T.forEach(function (t, n) {
+          hw = t[2] * 0.82;
+          s +=
+            '<path class="gl' +
+            (n % 2 ? " r" : "") +
+            '" d="M' +
+            (150 - hw) +
+            " " +
+            (t[1] - 16) +
+            "Q150 " +
+            (t[1] + 12) +
+            " " +
+            (150 + hw) +
+            " " +
+            (t[1] - 16) +
+            '"/>';
+        });
+        for (q = 0; q < 34; q++) {
+          t = T[Math.floor(rnd() * 5)];
+          y = t[0] + 14 + rnd() * (t[1] - t[0] - 24);
+          hw = ((t[2] * (y - t[0])) / (t[1] - t[0])) * 0.85;
+          x = 150 + (rnd() * 2 - 1) * hw;
+          c = ["#ff4d5e", "#ffd166", "#fff3c4"][q % 3];
+          s +=
+            '<circle class="o" style="animation-delay:' +
+            (rnd() * 2).toFixed(2) +
+            's" cx="' +
+            x.toFixed(1) +
+            '" cy="' +
+            y.toFixed(1) +
+            '" r="2.6" fill="' +
+            c +
+            '"/><circle class="o" cx="' +
+            x.toFixed(1) +
+            '" cy="' +
+            y.toFixed(1) +
+            '" r="6" fill="' +
+            c +
+            '" opacity=".22"/>';
+        }
+        [
+          [84, 288, "#e63950"],
+          [122, 294, "#ffd166"],
+          [178, 294, "#e63950"],
+          [216, 288, "#ffd166"],
+          [100, 238, "#ffd166"],
+          [150, 246, "#e63950"],
+          [200, 238, "#fff3c4"],
+          [116, 190, "#e63950"],
+          [184, 190, "#ffd166"],
+          [132, 140, "#ffd166"],
+          [168, 140, "#e63950"],
+          [150, 92, "#e63950"],
+          [140, 66, "#fff3c4"],
+          [162, 70, "#ffd166"],
+        ].forEach(function (o, n) {
+          s +=
+            '<g class="o" style="animation-delay:' +
+            n * 0.3 +
+            's"><rect x="' +
+            (o[0] - 2.5) +
+            '" y="' +
+            (o[1] - 10) +
+            '" width="5" height="4" fill="#e0a82e"/><circle cx="' +
+            o[0] +
+            '" cy="' +
+            o[1] +
+            '" r="7.5" fill="' +
+            o[2] +
+            '"/><circle cx="' +
+            o[0] +
+            '" cy="' +
+            o[1] +
+            '" r="7.5" fill="url(#bl)"/></g>';
+        });
+        [
+          [96, 262],
+          [204, 262],
+          [126, 214],
+          [174, 214],
+        ].forEach(function (o) {
+          s +=
+            '<g transform="translate(' +
+            o[0] +
+            " " +
+            o[1] +
+            ') scale(.8)"><path d="M0 0v16a5 5 0 0 0 10 0" fill="none" stroke="#fff" stroke-width="4.5"/><path d="M0 0v16a5 5 0 0 0 10 0" fill="none" stroke="#e63950" stroke-width="4.5" stroke-dasharray="3 3"/></g>';
+        });
+        [
+          [30, 120],
+          [270, 150],
+          [40, 250],
+          [264, 262],
+          [60, 60],
+          [246, 70],
+        ].forEach(function (o, n) {
+          s +=
+            '<path class="st" style="animation-delay:' +
+            n * 0.4 +
+            's" transform="translate(' +
+            o[0] +
+            " " +
+            o[1] +
+            ')" d="M0 -7Q0 0 7 0Q0 0 0 7Q0 0 -7 0Q0 0 0 -7z" fill="#fff"/>';
+        });
+        return (
+          s +
+          '<circle class="st" cx="150" cy="30" r="36" fill="url(#tgs)"/><path transform="translate(150 32) scale(.95) translate(-150 -34)" d="M150 4l9 20 22 2-17 15 5 22-19-12-19 12 5-22-17-15 22-2z" fill="#ffd166" stroke="#fff3c4" stroke-width="2" stroke-linejoin="round"/></svg>'
+        );
+      }
+      var SL = [
+          [50, 30],
+          [38, 46],
+          [62, 46],
+          [33, 62],
+          [67, 62],
+          [50, 56],
+          [38, 76],
+          [62, 76],
+        ],
+        TCL = ["#e63950", "#ffd166", "#2fa36b"],
+        DI = ["star", "bell", "flake", "cane", "sock", "star", "bell", "cane"];
+      function sh(n) {
+        return (n || "").split(" ").pop().slice(0, 7);
+      }
+      function drawTree(me) {
+        var h = treeSVG();
+        SL.forEach(function (s, n) {
+          var pos = "left:" + s[0] + "%;top:" + s[1] + "%";
+          if (n === 5)
+            h +=
+              '<div class="tgw" style="' +
+              pos +
+              '"><div class="tg ' +
+              (me ? "me" : "ph") +
+              '" style="--c:#ffd166"><span>' +
+              (me ? esc(sh(name)) : "Của bạn") +
+              "</span></div></div>";
+          else
+            h +=
+              '<div class="tgw" style="' +
+              pos +
+              '"><div class="tg" style="--c:' +
+              TCL[n % 3] +
+              ";animation-delay:" +
+              -n * 0.4 +
+              's">' +
+              ic(DI[n]) +
+              "</div></div>";
+        });
+        $("tree").innerHTML = h;
+      }
+      function sendCard() {
+        if (lock) return;
+        lock = 1;
+        drawTree(true);
+        sparkle();
+        setTimeout(function () {
+          lock = 0;
+          finish();
+        }, 1700);
+      }
+
+      function render() {
+        $("fill").style.width = (i / Q.length) * 100 + "%";
+        $("rider").style.left = Math.max(4, (i / Q.length) * 100) + "%";
+        if (!$("rider").innerHTML) $("rider").innerHTML = ic("deer");
+        $("cnt").textContent = "Câu " + (i + 1) + " / " + Q.length;
+        $("back").style.visibility = i > 0 ? "visible" : "hidden";
+        $("stk").innerHTML = ic(ST[i % ST.length]);
+        $("qtext").textContent = Q[i].q;
+        var qc = $("quiz");
+        qc.classList.remove("out");
+        qc.style.animation = "none";
+        void qc.offsetWidth;
+        qc.style.animation = "inR .45s cubic-bezier(.2,1.2,.4,1) both";
+        var h = $("opts");
+        h.innerHTML = "";
+        Q[i].o.forEach(function (t, oi) {
+          var b = document.createElement("button");
+          b.className = "opt";
+          b.innerHTML =
+            '<span class="oi v' +
+            (oi % 4) +
+            '">' +
+            oic(Q[i].i[oi]) +
+            "</span><span>" +
+            esc(t) +
+            "</span>";
+          b.style.animationDelay = oi * 0.07 + "s";
+          b.onclick = function () {
+            if (lock) return;
+            lock = 1;
+            b.classList.add("picked");
+            var sib = h.children;
+            for (var z = 0; z < sib.length; z++)
+              if (sib[z] !== b) sib[z].classList.add("dim");
+            ans.push(t);
+            code.push(oi);
+            ding();
+            sparks(b);
+            setTimeout(function () {
+              $("quiz").classList.add("out");
+              glow();
+              sparkle();
+            }, 380);
+            setTimeout(function () {
+              lock = 0;
+              i++;
+              if (i < Q.length) render();
+              else {
+                show("wish");
+                ding();
+              }
+            }, 680);
+          };
+          h.appendChild(b);
+        });
+      }
+      function finish() {
+        msg = $("msg").value.trim();
+        var hit = 0;
+        for (var z in KEY) {
+          if (code[z] === KEY[z]) hit++;
+        }
+        var s =
+          hit === 2
+            ? 95 + Math.floor(Math.random() * 5)
+            : hit === 1
+              ? 85 + Math.floor(Math.random() * 10)
+              : 75 + Math.floor(Math.random() * 10);
+        var tc = s >= 95 ? "#ffd166" : s >= 85 ? "#5ee08a" : "#ff8a9a";
+        $("rtitle").innerHTML =
+          esc(name) +
+          " – <span style='color:" +
+          tc +
+          "'>" +
+          (s >= 95 ? "Thân nhất" : s >= 85 ? "Rất thân" : "Thân") +
+          "</span>";
+        $("score").style.color = tc;
+        $("score").style.textShadow = "0 0 22px " + tc;
+        $("rmsg").textContent =
+          s >= 95
+            ? "Hiểu mình rất rõ."
+            : s >= 85
+              ? "Hiểu mình khá nhiều, còn vài chi tiết nhỏ nữa thôi."
+              : "Hiểu mình ở mức ổn, còn nhiều điều để biết thêm.";
+        $("xcard").innerHTML =
+          "<div class='gc'><div class='band'>" +
+          ic("hat") +
+          "MERRY CHRISTMAS" +
+          ic("tree") +
+          "</div><div class='to'>Gửi Ryan,</div><div class='body'>" +
+          (esc(msg) || "Giáng sinh an lành nha!") +
+          "</div><div class='sig'>— " +
+          esc(name) +
+          "</div><div class='row'>" +
+          ic("deer") +
+          ic("flake") +
+          ic("star") +
+          ic("cane") +
+          ic("bell") +
+          "</div><div class='dots'></div><div style='height:10px'></div></div>";
+        var h = "";
+        Q.forEach(function (q, n) {
+          var v = "";
+          if (n in KEY) {
+            v =
+              code[n] === KEY[n]
+                ? " <b style='color:#5ee08a'>Đúng</b>"
+                : " <b style='color:#ff8a9a'>Chưa đúng</b> <span>(đáp án: " +
+                  esc(Q[n].o[KEY[n]]) +
+                  ")</span>";
+          }
+          h += "<div><span>" + q.k + ":</span> " + esc(ans[n]) + v + "</div>";
+        });
+        h +=
+          "<div style='opacity:.45;font-size:12px;margin-top:6px'>Mã hạng: NL" +
+          code.join("") +
+          "</div>";
+        $("sheet").innerHTML = h;
+        FULL =
+          "NL" + code.join("") + "~" + b64(JSON.stringify({ n: name, m: msg }));
+        show("result");
+        var c = 0,
+          iv = setInterval(function () {
+            c += 3;
+            if (c >= s) {
+              c = s;
+              clearInterval(iv);
+            }
+            $("score").textContent = c + "%";
+          }, 25);
+        duck();
+        jingle();
+        boom();
+      }
+      $("go").onclick = function () {
+        name = $("name").value.trim();
+        if (!name) {
+          $("hint").textContent = "Nhập tên của bạn trước nhé";
+          var c = $("start");
+          c.classList.remove("shake");
+          void c.offsetWidth;
+          c.classList.add("shake");
+          return;
+        }
+        i = 0;
+        ans = [];
+        code = [];
+        try {
+          AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+          AC.resume();
+        } catch (e) {}
+        tone(1568, 0, 0.6, 0.15);
+        tone(1976, 0.12, 0.6, 0.12);
+        startBgm();
+        show("quiz");
+        render();
+      };
+      $("back").onclick = function () {
+        if (lock || i < 1) return;
+        ans.pop();
+        code.pop();
+        i--;
+        ding();
+        render();
+      };
+      $("back2").onclick = function () {
+        ans.pop();
+        code.pop();
+        i = Q.length - 1;
+        show("quiz");
+        render();
+      };
+      $("send").onclick = sendCard;
+      $("copy").onclick = function () {
+        var b = this;
+        function ok() {
+          b.textContent = "Đã sao chép";
+        }
+        function fb() {
+          var t = document.createElement("textarea");
+          t.value = FULL;
+          document.body.appendChild(t);
+          t.select();
+          try {
+            document.execCommand("copy");
+            ok();
+          } catch (e) {}
+          t.remove();
+        }
+        try {
+          navigator.clipboard.writeText(FULL).then(ok, fb);
+        } catch (e) {
+          fb();
+        }
+      };
+      $("mute").onclick = function () {
+        muted = !muted;
+        this.classList.toggle("off", muted);
+        if (MG) MG.gain.value = muted ? 0 : 1;
+      };
+      W.forEach(function (t) {
+        var c = document.createElement("button");
+        c.className = "chip";
+        c.textContent = t;
+        c.onclick = function () {
+          $("msg").value = t;
+          ding();
+        };
+        $("chips").appendChild(c);
+      });
+      var L = $("lights");
+      for (var n = 0; n < 18; n++) L.appendChild(document.createElement("i"));
+      var S = $("snow");
+      for (n = 0; n < 40; n++) {
+        var f = document.createElement("b"),
+          z = 2 + Math.random() * 5;
+        f.style.width = f.style.height = z + "px";
+        f.style.left = Math.random() * 100 + "%";
+        f.style.animationDuration = 6 + Math.random() * 8 + "s";
+        f.style.animationDelay = -Math.random() * 10 + "s";
+        S.appendChild(f);
+      }
+      var K = $("stick"),
+        E = [
+          "deer",
+          "hat",
+          "snow",
+          "tree",
+          "sock",
+          "cookie",
+          "bell",
+          "star",
+          "cane",
+          "flake",
+          "deer",
+          "hat",
+        ];
+      E.forEach(function (e, n) {
+        var s = document.createElement("span");
+        s.innerHTML = ic(e);
+        s.style.left = (n % 2 ? 88 - (n % 4) * 2 : 1 + (n % 4) * 2) + "%";
+        s.style.top = 8 + n * 7.4 + "%";
+        s.style.fontSize = 30 + (n % 3) * 5 + "px";
+        s.style.animationDelay = -n * 0.7 + "s";
+        K.appendChild(s);
+      });
+      document.addEventListener("visibilitychange", function () {
+        if (!AC) return;
+        if (document.hidden) AC.suspend();
+        else AC.resume();
+      });
+      fillIc();
+    </script>
+  </body>
+</html>
